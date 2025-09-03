@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kontak — Nabila</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent1:#3bb77e;--accent2:#2b8cff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Poppins,system-ui;padding:32px;background:linear-gradient(180deg,#0b1220,#0d1624);color:#111827}
+    .container{max-width:1100px;margin:0 auto;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 30px rgba(2,6,23,0.7)}
+    .header{background:linear-gradient(90deg,var(--accent1),var(--accent2));padding:40px;text-align:center;color:#fff}
+    .nav{display:flex;justify-content:center;gap:16px;margin-top:14px}
+    .nav a{color:rgba(255,255,255,0.95);text-decoration:none;padding:8px 12px;border-radius:10px}
+    .main{padding:36px}
+    .contact-wrap{display:grid;grid-template-columns:1fr 380px;gap:22px}
+    .contact-info{padding:18px;border-radius:12px;background:linear-gradient(180deg,rgba(0,0,0,0.02),rgba(0,0,0,0.01))}
+    .form{background:#fff;padding:18px;border-radius:12px;border:1px solid rgba(0,0,0,0.04)}
+    .input{display:flex;flex-direction:column;margin-bottom:12px}
+    .input input,.input textarea{padding:10px;border-radius:8px;border:1px solid rgba(0,0,0,0.06)}
+    .btn-send{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#fff;padding:10px 12px;border-radius:8px;border:none;font-weight:700;cursor:pointer}
+    .wa-btn{display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;
+            padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;margin-top:10px}
+    .wa-btn img{width:20px;height:20px}
+    .footer{padding:24px;text-align:center;background:rgba(3,7,12,0.06)}
+    @media(max-width:900px){.contact-wrap{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand" style="font-family:'Playfair Display',serif;font-size:28px">Kontak</div>
+      <div class="nav">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="kontak.html" style="background:rgba(0,0,0,0.12);padding:8px 12px;border-radius:8px">Kontak</a>
+      </div>
+    </header>
+
+    <main class="main">
+      <h1 style="font-family:'Playfair Display',serif">Hubungi Saya</h1>
+      <p style="color:#6b7280">Isi form di samping atau pakai info kontak di bawah.</p>
+
+      <div class="contact-wrap">
+        <aside class="contact-info">
+          <h3>Informasi</h3>
+          <p style="color:#6b7280">Email: 
+            <a href="mailto:nabilaavisha2503@gmail.com">nabilaavisha2503@gmail.com</a>
+          </p>
+          <p style="color:#6b7280">Instagram: 
+            <a href="https://www.instagram.com/iichqq?igsh=b3c5bnhnbTk1eWRk" target="_blank">@iichq</a>
+          </p>
+          <p style="color:#6b7280">WhatsApp:</p>
+          <a class="wa-btn" href="https://wa.me/6282114258300?text=Halo%20Nabila%2C%20saya%20ingin%20bertanya" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA">
+            Chat via WhatsApp
+          </a>
+          <p style="color:#6b7280;margin-top:8px">Biasanya saya merespons dalam 1-3 hari kerja.</p>
+        </aside>
+
+        <form class="form" onsubmit="alert('Form dummy — ganti action ke servermu');return false;">
+          <div class="input"><label>Nama</label><input type="text" required placeholder="Nama lengkap"></div>
+          <div class="input"><label>Email</label><input type="email" required placeholder="email@domain.com"></div>
+          <div class="input"><label>Pesan</label><textarea rows="5" required placeholder="Tulis pesan..."></textarea></div>
+          <button class="btn-send" type="submit">Kirim Pesan</button>
+        </form>
+      </div>
+
+      <footer class="footer">© 2025 Nabila</footer>
+    </main>
+  </div>
+</body>
+</html>
